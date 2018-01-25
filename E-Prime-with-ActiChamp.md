@@ -24,10 +24,10 @@ This must be defined in the "User" section of the program. To excess the “User
 
 ### DEBUGGING
 This must be defined in the "User" section of the program. To excess the “User” section, choose: “View”  “Script”. Enable the “User” tab. 
-#Const DEBUGGING=True 
-The Debugging switch facilitates the debugging of programs and can be customized as desired. Example: 
-#If DEBUGGING Then 
-If (GetAttrib("Subject") > 40) Then 
-MsgBox "Caution: Subject_ID is too large" 
-End If 
-#End If
+`#Const DEBUGGING=True `
+`The Debugging switch facilitates the debugging of programs and can be customized as desired. Example: `
+`#If DEBUGGING Then `
+`If (GetAttrib("Subject") > 40) Then `
+`MsgBox "Caution: Subject_ID is too large" `
+`End If `
+`#End If`
