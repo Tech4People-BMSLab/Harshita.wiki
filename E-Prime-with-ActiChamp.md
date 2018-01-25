@@ -77,3 +77,8 @@ Byte Ordering: LittleEndian
 • Set the name and the path of the BrainVision Recorder workspace (.rwksp file) in the INIT1LoadWorkspace (e.g. "C:\\Vision\\Workfiles\\Standard Workspace.rwksp"). It must define a file, which really exists on the Recorder computer and compatible to the EEG system.
 Set the name and the path of the BrainVision Recorder workspace …
 • Run the RemoteControlTestEP2-eng sample experiment
+
+
+[Reference link](http://www.brainproducts.com/downloads.php?kid=2&tab=7&dlspath=Recorder/Presentation/Presentation-Interfacing-Instructions.pdf)
+user id: u10292
+password: 1234
